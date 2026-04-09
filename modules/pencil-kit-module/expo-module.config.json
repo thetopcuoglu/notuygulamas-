@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["PencilKitModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.pencilkitmodule.PencilKitModule"]
+  }
+}
